@@ -37,12 +37,16 @@ services:
       DOLI_INIT_DEMO: ${DOLI_INIT_DEMO}
       DOLI_CRON_KEY: ${DOLI_CRON_KEY:-}
       DOLI_CRON_USER: ${DOLI_CRON_USER:-admin}
-      WWW_USER_ID: 1000
-      WWW_GROUP_ID: 1000
+      WWW_USER_ID: ${WWW_USER_ID:-1000}
+      WWW_GROUP_ID: ${WWW_GROUP_ID:-1000}
     volumes:
       - ./dolibarr/documents:/var/www/documents
       - ./dolibarr/custom:/var/www/html/custom
+      # conf.php de Dolibarr (htdocs/conf) : créé au 1er démarrage s'il est absent, modifiable ensuite
+      - ./dolibarr/conf:/var/www/html/conf
       - ./php/custom.ini:/usr/local/etc/php/conf.d/zz-custom.ini:ro
+      # Client mysql en utf8mb4 : évite les accents encodés deux fois à l'installation automatique
+      - ./php/mysql-client.cnf:/etc/mysql/conf.d/zz-utf8mb4.cnf:ro
 
   # Tâches planifiées de Dolibarr (module mondaykardinal, etc.).
   # Avec DOLI_CRON=1 l'image lance cron AU LIEU d'Apache : il faut donc un conteneur séparé.
@@ -66,12 +70,15 @@ services:
       DOLI_CRON: 1
       DOLI_CRON_KEY: ${DOLI_CRON_KEY:-}
       DOLI_CRON_USER: ${DOLI_CRON_USER:-admin}
-      WWW_USER_ID: 1000
-      WWW_GROUP_ID: 1000
+      WWW_USER_ID: ${WWW_USER_ID:-1000}
+      WWW_GROUP_ID: ${WWW_GROUP_ID:-1000}
     volumes:
       - ./dolibarr/documents:/var/www/documents
       - ./dolibarr/custom:/var/www/html/custom
+      - ./dolibarr/conf:/var/www/html/conf
       - ./php/custom.ini:/usr/local/etc/php/conf.d/zz-custom.ini:ro
+      # Client mysql en utf8mb4 : évite les accents encodés deux fois à l'installation automatique
+      - ./php/mysql-client.cnf:/etc/mysql/conf.d/zz-utf8mb4.cnf:ro
 
   adminer:
     image: adminer:latest

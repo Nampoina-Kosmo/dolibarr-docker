@@ -1,0 +1,5 @@
+# Client mysql de l'image Dolibarr : utf8mb4 au lieu de latin1 (valeur par défaut de l'image).
+# Sans ce fichier, l'installation automatique importe les fichiers SQL (en UTF-8) avec un client latin1
+# et tous les accents des données de départ sont encodés deux fois ("SociÃ©tÃ©" au lieu de "Société").
+[client]
+default-character-set = utf8mb4

@@ -1,6 +1,9 @@
 .env
 dolibarr/documents/*
 !dolibarr/documents/.gitkeep
+# conf.php contient le mot de passe de la base : jamais versionné (créé au 1er démarrage)
+dolibarr/conf/conf.php
+dolibarr/conf/conf.php.example
 dolibarr/custom/doliclaw/
 dolibarr/custom/einvoicing/
 dolibarr/custom/myfield/
