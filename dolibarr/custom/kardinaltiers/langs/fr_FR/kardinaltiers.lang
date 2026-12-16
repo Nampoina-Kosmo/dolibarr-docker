@@ -1,0 +1,18 @@
+# Dolibarr language file - fr_FR - kardinaltiers
+Module500100Name = Kardinal Tiers
+Module500100Desc = Attributs supplémentaires Kardinal sur les tiers
+KardinalTiersSetup = Configuration du module Kardinal Tiers
+KardinalTiersActive = Le module est actif. Les attributs supplémentaires ci-dessous sont créés et maintenus par le module sur les tiers.
+KardinalTiersHowToUpdate = Pour appliquer une nouvelle version des champs : désactiver puis réactiver le module. Les champs absents sont créés, les champs existants sont remis à leur définition. Aucune donnée n'est supprimée, même à la désactivation.
+KardinalTiersFields = Attributs gérés
+KardinalTiersCode = Code
+KardinalTiersObject = Objet
+KardinalTiersPosition = Position
+KardinalTiersRequired = Obligatoire
+KardinalTiersVisibility = Visibilité
+KardinalTiersPrintable = Sur les PDF
+KardinalTiersState = Etat
+KardinalTiersStateOk = Présent
+KardinalTiersStateMissing = Absent : désactiver puis réactiver le module
+KardinalTiersStateDifferent = Différent de la définition : désactiver puis réactiver le module
+KardinalTiersErrorSync = Erreur lors de la création des attributs supplémentaires :

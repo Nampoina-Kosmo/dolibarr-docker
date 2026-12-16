@@ -1,0 +1,18 @@
+# Dolibarr language file - en_US - kardinaltiers
+Module500100Name = Kardinal Tiers
+Module500100Desc = Kardinal extra fields on third parties
+KardinalTiersSetup = Kardinal Tiers module setup
+KardinalTiersActive = The module is enabled. The extra fields below are created and maintained by the module on third parties.
+KardinalTiersHowToUpdate = To apply a new version of the fields: disable then enable the module again. Missing fields are created, existing fields are reset to their definition. No data is ever deleted, even when disabling.
+KardinalTiersFields = Managed fields
+KardinalTiersCode = Code
+KardinalTiersObject = Object
+KardinalTiersPosition = Position
+KardinalTiersRequired = Required
+KardinalTiersVisibility = Visibility
+KardinalTiersPrintable = On PDF
+KardinalTiersState = State
+KardinalTiersStateOk = Present
+KardinalTiersStateMissing = Missing: disable then enable the module again
+KardinalTiersStateDifferent = Differs from the definition: disable then enable the module again
+KardinalTiersErrorSync = Error while creating extra fields:
