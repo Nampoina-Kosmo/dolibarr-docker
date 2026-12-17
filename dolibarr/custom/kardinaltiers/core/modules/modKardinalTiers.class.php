@@ -33,7 +33,7 @@ class modKardinalTiers extends DolibarrModules
 		$this->family = 'crm';
 		$this->name = preg_replace('/^mod/i', '', get_class($this));
 		$this->description = 'Attributs supplémentaires Kardinal sur les tiers';
-		$this->version = '1.0.0';
+		$this->version = '1.0.1';
 		$this->const_name = 'MAIN_MODULE_'.strtoupper($this->name);
 		$this->special = 0;
 		$this->picto = 'company';
@@ -83,9 +83,10 @@ class modKardinalTiers extends DolibarrModules
 	{
 		return array(
 			// v1.0.0 : le tiers fait partie du réseau
+			// v1.0.1 : code intra_reseaux -> intra_reseau, libellé « Intra-réseau (sans redevance) »
 			array(
-				'code'           => 'intra_reseaux',
-				'label'          => 'Intra réseaux',
+				'code'           => 'intra_reseau',
+				'label'          => 'Intra-réseau (sans redevance)',
 				'elementtype'    => 'societe',
 				'type'           => 'boolean',
 				'size'           => '',
